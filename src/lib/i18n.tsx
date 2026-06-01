@@ -29,10 +29,11 @@ export const dict = {
   // Footer
   "footer.about": {
     fr: "AFRIMEDEQ SARL est une entreprise spécialisée dans l'importation, la distribution et la commercialisation d'équipements médicaux, de dispositifs biomédicaux et de consommables de santé.",
-    en: "AFRIMEDEQ SARL is company specializing in the importation, distribution, and commercialization of medical equipment, biomedical devices, and healthcare consumables.",
+    en: "AFRIMEDEQ SARL is a company specializing in the importation, distribution, and commercialization of medical equipment, biomedical devices, and healthcare consumables.",
   },
   "footer.nav": { fr: "Navigation", en: "Navigation" },
   "footer.contact": { fr: "Contact", en: "Contact" },
+  "footer.address": { fr: "Conakry, République de Guinée", en: "Conakry, Republic of Guinea" },
   "footer.rights": { fr: "Tous droits réservés.", en: "All rights reserved." },
   "footer.website": { fr: "www.afrimedeq.com", en: "www.afrimedeq.com" },
 

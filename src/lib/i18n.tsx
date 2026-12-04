@@ -239,6 +239,15 @@ export const dict = {
   "c.f.send": { fr: "Envoyer la demande", en: "Send request" },
   "c.f.sending": { fr: "Envoi…", en: "Sending…" },
   "c.toast": { fr: "Demande prête à envoyer. Vérifiez votre client mail.", en: "Request ready to send. Check your email client." },
+
+  // Under construction (whole-site placeholder)
+  "uc.kicker": { fr: "En construction", en: "Under construction" },
+  "uc.title": { fr: "Notre site arrive bientôt.", en: "Our website is coming soon." },
+  "uc.text": {
+    fr: "Nous préparons une nouvelle expérience pour vous présenter nos équipements médicaux, nos services et nos solutions de santé. Merci de votre patience — revenez très vite.",
+    en: "We are preparing a new experience to showcase our medical equipment, services and healthcare solutions. Thank you for your patience — please check back very soon.",
+  },
+  "uc.contact": { fr: "Pour toute demande, contactez-nous :", en: "For any inquiry, contact us:" },
 } satisfies Dict;
 
 export type TKey = keyof typeof dict;

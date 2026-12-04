@@ -1,8 +1,7 @@
-import { Outlet, Link, useRouter, HeadContent, Scripts, createRootRouteWithContext } from "@tanstack/react-router";
+import { Link, useRouter, HeadContent, Scripts, createRootRouteWithContext } from "@tanstack/react-router";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import appCss from "../styles.css?url";
-import { SiteHeader } from "@/components/SiteHeader";
-import { SiteFooter } from "@/components/SiteFooter";
+import { UnderConstruction } from "@/components/UnderConstruction";
 import { LangSync } from "@/components/LangSync";
 import { Toaster } from "@/components/ui/sonner";
 import { LanguageProvider, useI18n } from "@/lib/i18n";
@@ -42,8 +41,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Afrimedeq — Medical equipment distribution in Guinea" },
-      { name: "description", content: "Afrimedeq SARL: distribution of CE/ISO certified medical equipment in Conakry and West Africa." },
+      { title: "Afrimedeq — En construction | Under construction" },
+      { name: "description", content: "Afrimedeq SARL — site en construction. Under construction: medical equipment distribution in Conakry and West Africa." },
       { property: "og:title", content: "Afrimedeq — Equipping Guinean healthcare" },
       { property: "og:description", content: "Trusted supply partner for healthcare professionals in Guinea." },
       { property: "og:type", content: "website" },
@@ -77,11 +76,9 @@ function RootComponent() {
       <ThemeProvider>
         <LanguageProvider>
           <LangSync />
-          <div className="flex min-h-screen flex-col">
-            <SiteHeader />
-            <main id="main-content" className="flex-1 scroll-mt-20"><Outlet /></main>
-            <SiteFooter />
-          </div>
+          {/* Whole-site under-construction placeholder.
+              To restore the site: render <SiteHeader />, <Outlet /> and <SiteFooter /> here instead. */}
+          <UnderConstruction />
           <Toaster position="top-center" richColors closeButton />
         </LanguageProvider>
       </ThemeProvider>
